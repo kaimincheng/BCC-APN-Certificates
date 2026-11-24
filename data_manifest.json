@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "description": "Exact input datasets for the finite APN classification verification. Each file is also checked mathematically by verify_all.py.",
+  "datasets": [
+    {
+      "path": "data/arithmetic/original_candidates.jsonl",
+      "sha256": "dd5d18e9856f9ba79b3552c0cd03203212e8ed3e1d50d2988cc288872bed5e9a",
+      "size_bytes": 804831,
+      "records": 3390
+    },
+    {
+      "path": "data/arithmetic/removal_decisions.jsonl",
+      "sha256": "0deb527ca2c2aedfb87cc0e157775ab5ce230b4b88feb22ee69006640477a520",
+      "size_bytes": 767118,
+      "records": 3390
+    },
+    {
+      "path": "data/composite/certificates.jsonl",
+      "sha256": "c8769358a6ffb9976d82c5b383cf17ec3f2a22d1321f83bc5c3ad205d6d01fe6",
+      "size_bytes": 199098,
+      "records": 203
+    },
+    {
+      "path": "data/noncoprime/noncoprime_family.jsonl",
+      "sha256": "c1b2cfbbab0042244927d2cd4aee06278357866a6489397251b09fe66c29e983",
+      "size_bytes": 9309,
+      "records": 19
+    },
+    {
+      "path": "data/prime/certificates.jsonl",
+      "sha256": "9ea9204a7e0da7e386ca0104df965b7a59b1d9265e86e04f086a289106813764",
+      "size_bytes": 1770157,
+      "records": 2864
+    }
+  ]
+}
