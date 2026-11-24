@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "scope": "Reconstructed finite target coverage; independent C++ binary-field Rabin tests, original root equations, linear independence, and six direct derivative identities per certificate at root_t.",
+  "counts": {
+    "field_moduli": 259,
+    "category_records": 3086,
+    "distinct_targets": 3075,
+    "root_equations": 9280,
+    "derivative_equations": 18516,
+    "main_classification_records": 3067,
+    "main_classification_derivative_equations": 18402
+  },
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "compiler_flags": [
+    "-O3",
+    "-std=c++17",
+    "-Wall",
+    "-Wextra"
+  ],
+  "stdout": "PASS: 259 irreducible field moduli; 3086 certificates; 9280 original root equations; all independent.\nPASS: six distinct derivative solutions for every certificate; 18516 derivative equations in total, including 18402 for 3067 main-classification records.\n",
+  "inputs_sha256": {
+    "data/prime/certificates.jsonl": "9ea9204a7e0da7e386ca0104df965b7a59b1d9265e86e04f086a289106813764",
+    "data/composite/certificates.jsonl": "c8769358a6ffb9976d82c5b383cf17ec3f2a22d1321f83bc5c3ad205d6d01fe6",
+    "data/noncoprime/noncoprime_family.jsonl": "c1b2cfbbab0042244927d2cd4aee06278357866a6489397251b09fe66c29e983",
+    "scripts/finite_reduction.py": "dac3c565bb1d077543562708b49cba321bd2fd49101e91c53ef81c02e1736e11",
+    "scripts/check_certificates.cpp": "b8125e6dc0490c65692c8cd7af67dee73048dae38c1822334d52bb7ea166a31f",
+    "verify_cpp.py": "69ac8e8b484576091ceeed1fd79c40beb0caf330bb56f138f76da7998d35e616"
+  },
+  "flattened_input_sha256": "139af5a2bd34ca87c5102a323a00a3d68df2ba9c585467b05f4d397ad2d50415",
+  "elapsed_seconds": 21.058175
+}

@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "date": "2026-11-24",
+  "pages": 31,
+  "paper_size": "A4",
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26",
+  "undefined_references": 0,
+  "undefined_citations": 0,
+  "latex_warnings": 0,
+  "overfull_boxes": 0,
+  "underfull_boxes": 0,
+  "visual_review": "All 31 pages inspected; equations, tables, margins and glyphs checked.",
+  "standalone_source": "BCC_APN_revised_20261124.tex",
+  "standalone_source_method": "Exact manuscript source with verification_stats.tex inlined; no external TeX inputs.",
+  "standalone_pdf_comparison": "All 31 pages have identical extracted text and raster pixels to the separately compiled reviewed manuscript.",
+  "files_sha256": {
+    "paper/manuscript.tex": "919814e2a67a5ec4c31c9cc2848086a82c46cfcb22580987056b38ca3195530d",
+    "paper/verification_stats.tex": "65d49b3f39126bcf31bdb555be12682cd6b77cf5f8fca2b1e76350ab3c453f9c",
+    "paper/manuscript.pdf": "062441357d094711bf920ccae2ce7c04ea88bd3e56fa728225327c30e235d2ab"
+  },
+  "standalone_source_sha256": "01eaab03301eeed1ba0af8cc0cc4bfedc4d30f8ba81d9930733616d5e66dd3a7"
+}
