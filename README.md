@@ -5,7 +5,7 @@
 This repository contains the manuscript and the complete exact finite
 verification supplement for:
 
-**Kaimin Cheng, _On the APN property of `x^(2^t - 1)` over `F_(2^n)`_.**
+**Kaimin Cheng and Jie Hu, _On the APN property of `x^(2^t - 1)` over `F_(2^n)`_.**
 
 The manuscript classifies the APN members of this family in every odd
 extension degree. The infinite parameter ranges are handled by the theorems
